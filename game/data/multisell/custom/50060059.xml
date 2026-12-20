@@ -1,0 +1,206 @@
+<?xml version="1.0" encoding="utf-8"?>
+<list xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../xsd/multisell.xsd">
+	<npcs>
+		<npc>50010</npc>
+	</npcs>
+	<item>
+		<ingredient id="57" count="258000" />
+		<production id="4051" count="1" />
+	</item>
+	<item>
+		<ingredient id="57" count="282000" />
+		<production id="4052" count="1" />
+	</item>
+	<item>
+		<ingredient id="57" count="233000" />
+		<production id="4053" count="1" />
+	</item>
+	<item>
+		<ingredient id="57" count="508000" />
+		<production id="4054" count="1" />
+	</item>
+	<item>
+		<ingredient id="57" count="156000" />
+		<production id="4055" count="1" />
+	</item>
+	<item>
+		<ingredient id="57" count="552000" />
+		<production id="4056" count="1" />
+	</item>
+	<item>
+		<ingredient id="57" count="358000" />
+		<production id="4057" count="1" />
+	</item>
+	<item>
+		<ingredient id="57" count="223000" />
+		<production id="4058" count="1" />
+	</item>
+	<item>
+		<ingredient id="57" count="192000" />
+		<production id="4059" count="1" />
+	</item>
+	<item>
+		<ingredient id="57" count="192000" />
+		<production id="4060" count="1" />
+	</item>
+	<item>
+		<ingredient id="57" count="223000" />
+		<production id="4061" count="1" />
+	</item>
+	<item>
+		<ingredient id="57" count="223000" />
+		<production id="4062" count="1" />
+	</item>
+	<item>
+		<ingredient id="57" count="223000" />
+		<production id="4063" count="1" />
+	</item>
+	<item>
+		<ingredient id="57" count="552000" />
+		<production id="4064" count="1" />
+	</item>
+	<item>
+		<ingredient id="57" count="358000" />
+		<production id="4065" count="1" />
+	</item>
+	<item>
+		<ingredient id="57" count="424000" />
+		<production id="4066" count="1" />
+	</item>
+	<item>
+		<ingredient id="57" count="279000" />
+		<production id="4067" count="1" />
+	</item>
+	<item>
+		<ingredient id="57" count="552000" />
+		<production id="4068" count="1" />
+	</item>
+	<item>
+		<ingredient id="57" count="424000" />
+		<production id="4069" count="1" />
+	</item>
+	<item>
+		<ingredient id="57" count="279000" />
+		<production id="4070" count="1" />
+	</item>
+	<item>
+		<ingredient id="57" count="552000" />
+		<production id="4071" count="1" />
+	</item>
+	<item>
+		<ingredient id="57" count="223000" />
+		<production id="4072" count="1" />
+	</item>
+	<item>
+		<ingredient id="57" count="192000" />
+		<production id="4073" count="1" />
+	</item>
+	<item>
+		<ingredient id="57" count="192000" />
+		<production id="4074" count="1" />
+	</item>
+	<item>
+		<ingredient id="57" count="192000" />
+		<production id="4075" count="1" />
+	</item>
+	<item>
+		<ingredient id="57" count="192000" />
+		<production id="4076" count="1" />
+	</item>
+	<item>
+		<ingredient id="57" count="222000" />
+		<production id="4077" count="1" />
+	</item>
+	<item>
+		<ingredient id="57" count="685000" />
+		<production id="4078" count="1" />
+	</item>
+	<item>
+		<ingredient id="57" count="192000" />
+		<production id="4079" count="1" />
+	</item>
+	<item>
+		<ingredient id="57" count="486000" />
+		<production id="4080" count="1" />
+	</item>
+	<item>
+		<ingredient id="57" count="1010000" />
+		<production id="4081" count="1" />
+	</item>
+	<item>
+		<ingredient id="57" count="885000" />
+		<production id="4082" count="1" />
+	</item>
+	<item>
+		<ingredient id="57" count="885000" />
+		<production id="4083" count="1" />
+	</item>
+	<item>
+		<ingredient id="57" count="575000" />
+		<production id="4084" count="1" />
+	</item>
+	<item>
+		<ingredient id="57" count="575000" />
+		<production id="4085" count="1" />
+	</item>
+	<item>
+		<ingredient id="57" count="426000" />
+		<production id="4086" count="1" />
+	</item>
+	<item>
+		<ingredient id="57" count="426000" />
+		<production id="4087" count="1" />
+	</item>
+	<item>
+		<ingredient id="57" count="265000" />
+		<production id="4088" count="1" />
+	</item>
+	<item>
+		<ingredient id="57" count="265000" />
+		<production id="4089" count="1" />
+	</item>
+	<item>
+		<ingredient id="57" count="223000" />
+		<production id="4090" count="1" />
+	</item>
+	<item>
+		<ingredient id="57" count="223000" />
+		<production id="4091" count="1" />
+	</item>
+	<item>
+		<ingredient id="57" count="223000" />
+		<production id="4092" count="1" />
+	</item>
+	<item>
+		<ingredient id="57" count="223000" />
+		<production id="4093" count="1" />
+	</item>
+	<item>
+		<ingredient id="57" count="223000" />
+		<production id="4094" count="1" />
+	</item>
+	<item>
+		<ingredient id="57" count="223000" />
+		<production id="4095" count="1" />
+	</item>
+	<item>
+		<ingredient id="57" count="223000" />
+		<production id="4096" count="1" />
+	</item>
+	<item>
+		<ingredient id="57" count="192000" />
+		<production id="4097" count="1" />
+	</item>
+	<item>
+		<ingredient id="57" count="192000" />
+		<production id="4098" count="1" />
+	</item>
+	<item>
+		<ingredient id="57" count="223000" />
+		<production id="4099" count="1" />
+	</item>
+	<item>
+		<ingredient id="57" count="192000" />
+		<production id="4100" count="1" />
+	</item>
+</list>

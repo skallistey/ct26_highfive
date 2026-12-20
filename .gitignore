@@ -1,0 +1,10 @@
+﻿@'
+/*
+!/game/
+!/libs/
+!/login/
+!/.gitignore
+
+/game/log/
+/login/log/
+'@ | Set-Content "$server\.gitignore" -Encoding UTF8

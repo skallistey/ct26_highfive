@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<event name="L2 Day" active="23 03 2006-28 03 2016" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../../xsd/eventConfig.xsd">
+	<droplist>
+		<add item="3875" min="1" max="1" chance="1%" /> <!-- A -->
+		<add item="3876" min="1" max="1" chance="1%" /> <!-- C -->
+		<add item="3877" min="1" max="1" chance="1%" /> <!-- E -->
+		<add item="3878" min="1" max="1" chance="1%" /> <!-- F -->
+		<add item="3879" min="1" max="1" chance="1%" /> <!-- G -->
+		<add item="3880" min="1" max="1" chance="1%" /> <!-- H -->
+		<add item="3881" min="1" max="1" chance="1%" /> <!-- I -->
+		<add item="3882" min="1" max="1" chance="1%" /> <!-- L -->
+		<add item="3883" min="1" max="1" chance="1%" /> <!-- N -->
+		<add item="3884" min="1" max="1" chance="1%" /> <!-- O -->
+		<add item="3885" min="1" max="1" chance="1%" /> <!-- R -->
+		<add item="3886" min="1" max="1" chance="1%" /> <!-- S -->
+		<add item="3887" min="1" max="1" chance="1%" /> <!-- T -->
+		<add item="3888" min="1" max="1" chance="1%" /> <!-- II -->
+	</droplist>
+	<spawnlist>
+		<add npc="31854" x="-84128" y="243258" z="-3735" heading="9707" />
+		<add npc="31855" x="45510" y="48364" z="-3065" heading="49859" />
+		<add npc="31856" x="11861" y="16173" z="-4568" heading="18289" />
+		<add npc="31857" x="115639" y="-178066" z="-921" heading="27485" />
+		<add npc="31858" x="-44810" y="-113388" z="-192" heading="15527" />
+		<!-- L2Hub: менеджеры в больших городах — рядом с баффером и GM-шопом; свиток даётся в свой город (L2Day.java, TOWN_SCROLLS) -->
+		<add npc="31854" x="-80525" y="149828" z="-3040" heading="20480" /> <!-- L2Hub: Gludin Village -->
+		<add npc="31854" x="-12965" y="122856" z="-3112" heading="49152" /> <!-- L2Hub: Town of Gludio -->
+		<add npc="31854" x="15829" y="142990" z="-2696" heading="16000" /> <!-- L2Hub: Town of Dion -->
+		<add npc="31854" x="83591" y="147927" z="-3400" heading="16384" /> <!-- L2Hub: Town of Giran -->
+		<add npc="31854" x="111233" y="219457" z="-3544" heading="49756" /> <!-- L2Hub: Town of Heine -->
+		<add npc="31854" x="117143" y="77149" z="-2680" heading="34000" /> <!-- L2Hub: Hunters Village -->
+		<add npc="31854" x="82951" y="53363" z="-1488" heading="31000" /> <!-- L2Hub: Town of Oren -->
+		<add npc="31854" x="146851" y="25613" z="-2008" heading="0" /> <!-- L2Hub: Town of Aden -->
+		<add npc="31854" x="147810" y="-55255" z="-2728" heading="48000" /> <!-- L2Hub: Town of Goddard -->
+		<add npc="31854" x="43647" y="-47688" z="-792" heading="50000" /> <!-- L2Hub: Town of Rune -->
+		<add npc="31854" x="87187" y="-143516" z="-1288" heading="15584" /> <!-- L2Hub: Town of Schuttgart -->
+	</spawnlist>
+	<messages>
+		<add type="onEnd" text="L2 Day: Event end!" />
+		<add type="onEnter" text="L2 Day Event: Collect letters from monsters. Create the words NCSOFT, CHRONICLE and LINEAGE II. Turn these letters to the Event Manager in the starting villages or in the big towns next to the buffer and win great prizes!" />
+	</messages>
+</event>

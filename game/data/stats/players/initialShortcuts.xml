@@ -1,0 +1,187 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<list xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../xsd/initialShortcuts.xsd">
+	<!-- Global shortcuts -->
+	<shortcuts>
+		<page pageId="0">
+			<slot slotId="0" shortcutType="ACTION" shortcutId="2" />
+			<slot slotId="3" shortcutType="ACTION" shortcutId="5" />
+			<slot slotId="10" shortcutType="ACTION" shortcutId="0" />
+		</page>
+		<page pageId="1">
+			<slot slotId="0" shortcutType="MACRO" shortcutId="10105" />
+			<slot slotId="1" shortcutType="MACRO" shortcutId="10104" />
+			<slot slotId="2" shortcutType="MACRO" shortcutId="10103" />
+			<slot slotId="3" shortcutType="MACRO" shortcutId="10102" />
+			<slot slotId="4" shortcutType="MACRO" shortcutId="10101" />
+			<slot slotId="5" shortcutType="MACRO" shortcutId="10100" />
+			<slot slotId="6" shortcutType="MACRO" shortcutId="10113" />
+			<slot slotId="7" shortcutType="MACRO" shortcutId="10115" />
+		</page>
+	</shortcuts>
+	<!-- Human Mystic -->
+	<shortcuts classId="10">
+		<page pageId="0">
+			<slot slotId="1" shortcutType="SKILL" shortcutId="1177" shortcutLevel="1" /> <!-- Wind Strike -->
+			<slot slotId="9" shortcutType="SKILL" shortcutId="1216" shortcutLevel="1" /> <!-- Self Heal -->
+		</page>
+	</shortcuts>
+	<!-- Elven Mystic -->
+	<shortcuts classId="25">
+		<page pageId="0">
+			<slot slotId="1" shortcutType="SKILL" shortcutId="1177" shortcutLevel="1" /> <!-- Wind Strike -->
+			<slot slotId="9" shortcutType="SKILL" shortcutId="1216" shortcutLevel="1" /> <!-- Self Heal -->
+		</page>
+	</shortcuts>
+	<!-- Dark Mystic -->
+	<shortcuts classId="38">
+		<page pageId="0">
+			<slot slotId="1" shortcutType="SKILL" shortcutId="1177" shortcutLevel="1" /> <!-- Wind Strike -->
+			<slot slotId="9" shortcutType="SKILL" shortcutId="1216" shortcutLevel="1" /> <!-- Self Heal -->
+		</page>
+	</shortcuts>
+	<!-- Orc Mystic -->
+	<shortcuts classId="49">
+		<page pageId="0">
+			<slot slotId="1" shortcutType="SKILL" shortcutId="1001" shortcutLevel="1" /> <!-- Soul Cry -->
+		</page>
+	</shortcuts>
+	<!-- Macro presets -->
+	<macros>
+		<!-- Macro example with multiple commands. -->
+		<macro macroId="10000" icon="1" name="Macro name" description="This is a test." acronym="HI!" enabled="false"> <!-- Macro ID must be over 1000, use higher values to avoid conflicts with already existing macros. -->
+			<command type="SKILL" skillId="1177" skillLevel="1" /> <!-- To define a skill always include skill ID and level. -->
+			<command type="DELAY" delay="5" /> <!-- To define a delay always define the time in seconds. -->
+			<command type="TEXT">/loc</command> <!-- To define a command, just include the string as if it was typed in-game. -->
+			<command type="TEXT">!Hellooooo world!</command> <!-- To define a text, just include the string as if it was typed in-game. -->
+			<command type="SHORTCUT" page="0" slot="11" /> <!-- To define a shortcut (to an equipped item in example), include page and slot number. -->
+		</macro>
+		<!-- L2Hub: окно напарников-фантомов, в нём же шпаргалка приказов для чата пати. -->
+		<macro macroId="10100" icon="1" name="Напарник" description="Окно напарников и приказы (.buddy)" acronym="BUDY">
+			<command type="TEXT">.buddy</command>
+		</macro>
+		<!-- L2Hub: застрял — в ближайший город; мгновенно, если в «Модах и ивентах» включён «Мгновенный /unstuck». -->
+		<macro macroId="10101" icon="2" name="Застрял" description="Вернуться в город (/unstuck)" acronym="UNST">
+			<command type="TEXT">/unstuck</command>
+		</macro>
+		<!-- L2Hub: охотники мира — кто где качается, позвать в пати (.hunters). -->
+		<macro macroId="10102" icon="3" name="Пешки" description="Кто где качается (.hunters)" acronym="HUNT">
+			<command type="TEXT">.hunters</command>
+		</macro>
+		<!-- L2Hub: поручения дня и награды за них (.daily). -->
+		<macro macroId="10103" icon="4" name="Поручения" description="Поручения дня, награды (.daily)" acronym="DAY">
+			<command type="TEXT">.daily</command>
+		</macro>
+		<!-- L2Hub: рейд охотников на РБ — вступить, телепорт к сбору (.raid). -->
+		<macro macroId="10104" icon="5" name="Рейд" description="Рейд пешек на РБ (.raid)" acronym="RAID">
+			<command type="TEXT">.raid</command>
+		</macro>
+		<!-- L2Hub: мир сейчас — суперчемпионы, сезонные события, ивенты (.world). -->
+		<macro macroId="10105" icon="6" name="Мир" description="Чемпионы, события, ивенты (.world)" acronym="WRLD">
+			<command type="TEXT">.world</command>
+		</macro>
+		<!-- L2Hub: автобой: окно с настройками и кнопкой пуска; первый пуск сам включает атаку или заклинания. -->
+		<macro macroId="10106" icon="0" name="Автобой" description="Окно автобоя (.play)" acronym="AUTO">
+			<command type="TEXT">.play</command>
+		</macro>
+		<!-- L2Hub: автобой: пуск одним нажатием. -->
+		<macro macroId="10107" icon="0" name="Автобой пуск" description="Запустить автобой (.play start)" acronym="GO">
+			<command type="TEXT">.play start</command>
+		</macro>
+		<!-- L2Hub: автобой: стоп одним нажатием. -->
+		<macro macroId="10108" icon="0" name="Автобой стоп" description="Остановить автобой (.play stop)" acronym="STOP">
+			<command type="TEXT">.play stop</command>
+		</macro>
+		<!-- L2Hub: какие скиллы использует автобой. -->
+		<macro macroId="10109" icon="1" name="Скиллы боя" description="Скиллы автобоя (.playskills)" acronym="SKIL">
+			<command type="TEXT">.playskills</command>
+		</macro>
+		<!-- L2Hub: какие предметы использует автобой. -->
+		<macro macroId="10110" icon="1" name="Вещи боя" description="Предметы автобоя (.playitems)" acronym="ITEM">
+			<command type="TEXT">.playitems</command>
+		</macro>
+		<!-- L2Hub: какую банку HP пьёт автобой. -->
+		<macro macroId="10111" icon="2" name="Банка HP" description="Банка HP автобоя (.playpotion)" acronym="HP">
+			<command type="TEXT">.playpotion</command>
+		</macro>
+		<!-- L2Hub: какую банку MP пьёт автобой. -->
+		<macro macroId="10112" icon="2" name="Банка MP" description="Банка MP автобоя (.playmana)" acronym="MP">
+			<command type="TEXT">.playmana</command>
+		</macro>
+		<!-- L2Hub: автопоты: включить. -->
+		<macro macroId="10113" icon="3" name="Автопоты" description="Настройки автопотов (.autopots)" acronym="APON">
+			<command type="TEXT">.autopots</command>
+		</macro>
+		<!-- L2Hub: автопоты: выключить. -->
+		<macro macroId="10114" icon="3" name="Автопоты выкл" description="Выключить автопоты (.apoff)" acronym="APOF">
+			<command type="TEXT">.apoff</command>
+		</macro>
+		<!-- L2Hub: кланы охотников: уровень, состав, кто набирает. -->
+		<macro macroId="10115" icon="4" name="Кланы" description="Кланы пешек (.clans)" acronym="CLAN">
+			<command type="TEXT">.clans</command>
+		</macro>
+		<!-- L2Hub: не получать опыт. -->
+		<macro macroId="10116" icon="5" name="Опыт выкл" description="Не получать опыт (.expoff)" acronym="EXOF">
+			<command type="TEXT">.expoff</command>
+		</macro>
+		<!-- L2Hub: снова получать опыт. -->
+		<macro macroId="10117" icon="5" name="Опыт вкл" description="Снова получать опыт (.expon)" acronym="EXON">
+			<command type="TEXT">.expon</command>
+		</macro>
+		<!-- L2Hub: сколько людей и охотников в игре. -->
+		<macro macroId="10118" icon="6" name="Онлайн" description="Кто сейчас в игре (.online)" acronym="ONLN">
+			<command type="TEXT">.online</command>
+		</macro>
+		<!-- L2Hub: выйти из игры, оставив лавку. -->
+		<macro macroId="10119" icon="6" name="Лавка офлайн" description="Лавка в офлайне (.offline)" acronym="OFFL">
+			<command type="TEXT">.offline</command>
+		</macro>
+		<!-- L2Hub: выйти из игры, оставив автобой. -->
+		<macro macroId="10120" icon="6" name="Игра офлайн" description="Игра офлайн (.offlineplay)" acronym="OFPL">
+			<command type="TEXT">.offlineplay</command>
+		</macro>
+		<!-- L2Hub: язык окон сервера. -->
+		<macro macroId="10121" icon="1" name="Язык" description="Язык сервера (.lang)" acronym="LANG">
+			<command type="TEXT">.lang</command>
+		</macro>
+		<!-- L2Hub: уровень и доверие Хеллбаунда. -->
+		<macro macroId="10122" icon="2" name="Хеллбаунд" description="Уровень Хеллбаунда (.hellbound)" acronym="HB">
+			<command type="TEXT">.hellbound</command>
+		</macro>
+		<!-- L2Hub: окно продажи своих бафов. -->
+		<macro macroId="10123" icon="3" name="Продажа бафов" description="Продавать свои бафы (.sellbuff)" acronym="BUFF">
+			<command type="TEXT">.sellbuff</command>
+		</macro>
+		<!-- L2Hub: банк: справка. -->
+		<macro macroId="10124" icon="4" name="Банк" description="Справка банка (.bank)" acronym="BANK">
+			<command type="TEXT">.bank</command>
+		</macro>
+		<!-- L2Hub: банк: адену в слитки. -->
+		<macro macroId="10125" icon="4" name="Адену в слитки" description="Адену в слитки (.deposit)" acronym="DEPO">
+			<command type="TEXT">.deposit</command>
+		</macro>
+		<!-- L2Hub: банк: слитки в адену. -->
+		<macro macroId="10126" icon="4" name="Слитки в адену" description="Слитки в адену (.withdraw)" acronym="WITH">
+			<command type="TEXT">.withdraw</command>
+		</macro>
+		<!-- L2Hub: премиум-статус. -->
+		<macro macroId="10127" icon="5" name="Премиум" description="Премиум-статус (.premium)" acronym="PREM">
+			<command type="TEXT">.premium</command>
+		</macro>
+		<!-- L2Hub: свадьбы: предложить брак цели. -->
+		<macro macroId="10128" icon="3" name="Помолвка" description="Предложить брак (.engage)" acronym="ENGA">
+			<command type="TEXT">.engage</command>
+		</macro>
+		<!-- L2Hub: свадьбы: развод. -->
+		<macro macroId="10129" icon="3" name="Развод" description="Развестись (.divorce)" acronym="DIVO">
+			<command type="TEXT">.divorce</command>
+		</macro>
+		<!-- L2Hub: свадьбы: телепорт к супругу. -->
+		<macro macroId="10130" icon="3" name="К супругу" description="Телепорт к супругу (.gotolove)" acronym="LOVE">
+			<command type="TEXT">.gotolove</command>
+		</macro>
+		<!-- L2Hub: сменить пароль учётной записи. -->
+		<macro macroId="10131" icon="6" name="Пароль" description="Сменить пароль (.changepassword)" acronym="PASS">
+			<command type="TEXT">.changepassword</command>
+		</macro>
+	</macros>
+</list>

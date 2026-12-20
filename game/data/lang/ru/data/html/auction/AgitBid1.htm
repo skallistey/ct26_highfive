@@ -1,0 +1,22 @@
+<html><body>
+<font color="LEVEL">Делать ставки можно только на одну клановую обитель.</font> При подаче заявки указанная сумма адены <font color="LEVEL">вносится в залог</font> из кланового склада на аукцион. <font color="LEVEL">10% от суммы ставки составляет налог на сделку</font>, который не возвращается даже при отмене ставки.<br>
+<font color="LEVEL">Сумма ставки</font> должна превышать минимальную ставку (или предыдущую ставку при повторной подаче заявки). Клан, предложивший наибольшую сумму к окончанию аукциона, выигрывает торги.<br>
+Сейчас на клановом складе <font color="aaccff">%PLEDGE_ADENA%</font> аден. Минимальная сумма ставки - <font color="aaccff">%AGIT_AUCTION_MINBID%</font> аден.<br>
+Сколько вы хотите поставить?
+<table width=270 border=0>
+<tr>
+<td width=220 align=right><edit var=bidprice width=230 align=right type=number></td>
+<td width=40 align=right>аден</td>
+</tr>
+</table>
+<img src="L2UI.SquareBlank" width=270 height=10>
+<img src="L2UI.SquareWhite" width=270 height=1>
+<img src="L2UI.SquareBlank" width=270 height=5>
+<table width=270 border=0>
+<tr>
+<td width=110></td>
+<td width=80 align=center><button action="%AGIT_LINK_BACK%" value="Назад" width=80 height=27 back="L2UI_CT1.Button_DF_Down" fore="L2UI_CT1.Button_DF"></td>
+<td width=80 align=center><button action="bypass -h npc_%objectId%_bid $bidprice" value="Подтвердить" width=80 height=27 back="L2UI_CT1.Button_DF_Down" fore="L2UI_CT1.Button_DF"></td>
+</tr>
+</table>
+</body></html>

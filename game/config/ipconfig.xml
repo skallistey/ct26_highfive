@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- L2Hub, локальный режим: клиентам отдаётся только 127.0.0.1. Вторая подсеть — тоже на 127.0.0.1: гейм C1 (Mobius
+     C1_HarbingersOfWar, AuthRequest) берёт третий адрес списка и без неё падает при регистрации на логине. -->
+<gameserver address="127.0.0.1" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../data/xsd/ipconfig.xsd">
+	<define subnet="127.0.0.0/8" address="127.0.0.1" />
+	<define subnet="169.254.0.0/16" address="127.0.0.1" />
+</gameserver>

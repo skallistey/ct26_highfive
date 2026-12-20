@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+<list xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../xsd/multisell.xsd">
+	<npcs>
+		<npc>50010</npc>
+	</npcs>
+	<item>
+		<ingredient id="57" count="23300000" />
+		<production id="11575" count="1" />
+	</item>
+	<item>
+		<ingredient id="57" count="31100000" />
+		<production id="11576" count="1" />
+	</item>
+	<item>
+		<ingredient id="57" count="15500000" />
+		<production id="11577" count="1" />
+	</item>
+	<item>
+		<ingredient id="57" count="35600000" />
+		<production id="11578" count="1" />
+	</item>
+	<item>
+		<ingredient id="57" count="47400000" />
+		<production id="11579" count="1" />
+	</item>
+	<item>
+		<ingredient id="57" count="23700000" />
+		<production id="11580" count="1" />
+	</item>
+	<item>
+		<ingredient id="57" count="67000000" />
+		<production id="11584" count="1" />
+	</item>
+	<item>
+		<ingredient id="57" count="33500000" />
+		<production id="11585" count="1" />
+	</item>
+	<item>
+		<ingredient id="57" count="50200000" />
+		<production id="11586" count="1" />
+	</item>
+	<item>
+		<ingredient id="57" count="99900000" />
+		<production id="11587" count="1" />
+	</item>
+	<item>
+		<ingredient id="57" count="50000000" />
+		<production id="11588" count="1" />
+	</item>
+	<item>
+		<ingredient id="57" count="74900000" />
+		<production id="11589" count="1" />
+	</item>
+	<item>
+		<ingredient id="57" count="218000000" />
+		<production id="11596" count="1" />
+	</item>
+	<item>
+		<ingredient id="57" count="109000000" />
+		<production id="11597" count="1" />
+	</item>
+	<item>
+		<ingredient id="57" count="164000000" />
+		<production id="11598" count="1" />
+	</item>
+	<item>
+		<ingredient id="57" count="397000000" />
+		<production id="11599" count="1" />
+	</item>
+	<item>
+		<ingredient id="57" count="199000000" />
+		<production id="11600" count="1" />
+	</item>
+	<item>
+		<ingredient id="57" count="298000000" />
+		<production id="11601" count="1" />
+	</item>
+</list>
