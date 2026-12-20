@@ -1,4 +1,3 @@
-﻿@'
 /*
 !/game/
 !/libs/
@@ -10,4 +9,3 @@
 
 /game/config/Database.ini
 /login/config/Database.ini
-'@ | Set-Content "$server\.gitignore" -Encoding UTF8
